@@ -17,17 +17,7 @@ print("Hello World")
         {
           "type": "string literal",
           "components": [
-            "H",
-            "e",
-            "l",
-            "l",
-            "o",
-            " ",
-            "W",
-            "o",
-            "r",
-            "l",
-            "d"
+            "Hello World"
           ]
         }
       ]
