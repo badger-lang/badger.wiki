@@ -1,5 +1,7 @@
 Badger can be compiled to an AST structure that is encoded in JSON. This allows multiple languages to very easily interpret Badger programs.
 
+The AST looks very very big when 
+
 ## Hello World
 
 ```badger
