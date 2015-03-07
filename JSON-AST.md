@@ -1,6 +1,6 @@
 Badger can be compiled to an AST structure that is encoded in JSON. This allows multiple languages to very easily interpret Badger programs.
 
-The AST looks very very big when 
+The AST looks very very big compared to the input. This is a good thing, because it allows people to write simple compilers and interpreters of the AST.
 
 ## Hello World
 
